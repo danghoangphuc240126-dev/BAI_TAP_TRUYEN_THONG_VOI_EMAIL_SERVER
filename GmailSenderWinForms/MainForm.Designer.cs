@@ -127,6 +127,7 @@ partial class MainForm
         txtBody.TabIndex = 5;
 
         // Tep dinh kem
+        lblAttachments.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
         lblAttachments.AutoSize = true;
         lblAttachments.Location = new Point(16, 314);
         lblAttachments.Text = "Đính kèm:";
